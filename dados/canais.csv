@@ -1,0 +1,6 @@
+canal,dispositivo,clientes,autorizados,taxa_autorizacao,retornos_observados,status_sem_retorno
+App,Android,5830,3373,0.5785591766723842,3014,359
+App,iOS,5715,3368,0.589326334208224,3021,347
+Web,Android,1461,727,0.4976043805612594,651,76
+Web,Desktop,1451,710,0.48931771192281187,631,79
+Web,iOS,1543,793,0.5139338950097213,724,69
